@@ -1,0 +1,184 @@
+<!DOCTYPE html5>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Trabalhos</title>
+
+</head>
+<style>
+    /* informações sobre borda do corpo da pagina*/
+    body {
+        margin: 0;
+    }
+
+    /* informando que trabalharemos com grid*/
+    .recipiente {
+        display: grid;
+    }
+
+    /* Definindo configuração Parte superior da Pagina*/
+    header {
+        grid-column-start: 1;
+        grid-column-end: 14;
+        background-color: rgb(208, 14, 14);
+    }
+
+    /* Definindo configuração do menu*/
+    .menu {
+        grid-column-start: 7;
+        grid-column-end: 14;
+        justify-content: center;
+        gap: 100px;
+        background-color: rgb(234, 98, 98);
+    }
+
+    /* Definindo configuração da imagem lado esquerdo*/
+    .imagem-ander {
+        grid-column-start: 1;
+        grid-column-end: 2;
+        background-color: rgb(199, 169, 169);
+
+    }
+
+    /* Definindo configurações texto principal*/
+    .texto-principal {
+        grid-column-start: 2;
+        grid-column-end: 12;
+        background-color: whitesmoke;
+        padding-left: 30px;
+        padding-right: 30px;
+        text-align: justify;
+    }
+
+    /* Definindo configuração rodapé*/
+    footer {
+        grid-column-start: 1;
+        grid-column-end: 12;
+        background-color: rgb(67, 4, 4);
+        color: rgb(0, 0, 0);
+        text-align: center;
+
+    }
+
+    /* Definindo configurações das listas e links*/
+    ul {
+        list-style-type: none;
+        color: darkslategrey;
+
+
+    }
+
+    a,
+    a:link {
+        text-decoration: none;
+        color: black;
+        padding: 8px 16px;
+        border: solid color darkslategrey 2px;
+    }
+
+
+    li {
+        float: left;
+    }
+
+    a:hover {
+        background-color: rgb(80, 24, 24);
+        color: beige;
+
+    }
+</style>
+
+<body>
+
+
+    <!- parte superior da pagina -->
+
+        <header class="recipiente">
+            <h1 style="color: rgb(0, 0, 0);text-align: center;">Portifólios
+            </h1>
+            <br>
+
+        </header>
+        <!-desenvolvendo corpo do trabalho informações sobre a pagina -->
+            <nav class="recipiente menu">
+
+                <ul>
+                    <li><a href="Trabalho.html">Pagina principal</a></li>
+                    <li><a href="Minha-formacao-profissional.html">Minha formação profissional</a></li>
+                    <li><a href="Meus-hobies.html">Meus-hobies Favoritos</a></li>
+                    <li><a href="Contato.html">Contato</a></li>
+                </ul>
+
+            </nav>
+
+            <div class="recipiente">
+                <aside class="imagem-ander">
+                    <img src="imagens/img-ander-traba.jpg" max height="300px max width 300px">
+                    <div class="informacoes">
+                        <h3>
+                            <p><b> Meus trabalhos: </b>
+                            <h3>
+                                </p>
+                                <h4>
+                                    <p><b>Linguagem HTML</b>
+
+                                    </p>
+
+                                    <p><b> Linguagem CSS</b>
+
+
+                                    <p>Linguagem JAVA SCRIPT
+
+
+
+                                </h4>
+                    </div>
+
+
+                </aside>
+
+                <selection class="texto-principal">
+
+                    <h1 style="color: darkslategrey;text-align: center;">Alguns de meus trabalhos</h1>
+
+
+                    <!-desenvolvendo corpo do trabalho informações sobre a pagina -->
+                        <h3>
+                            <ul>
+                                <li><a link href="Mario.html">Mario</a></li>
+                                <li><a link href="javaexer1.html">Calculadora simples</a></li>
+                                <li><a link href="exercicio3.html">Trabalho simples cores de fundo</a></li>
+                                <li><a link href="exercicio1css.html">Trabalho css simples</a></li>
+                            </ul>
+
+                        </h3>
+
+                        <br>
+                        <br>
+                        <br>
+
+                        <h2>
+                        <p style="color: darkslategrey;text-align: justify;">Aqui na lista acima consta alguns de meus singelos trabalho de iniciante , onde minha primeira
+                            displina que cursei contemplava exerciios basicos de HTML, CSS e JAVA SCRIPT. </p>
+                        </h2>
+                </selection>
+            
+
+                
+                <footer>
+                    <h2>
+
+                        <h1 style="color:rgb(0, 0, 0);text-align: center;"> Obrigado conhecer um pouco sobre os meus
+                            trabalhos
+                            <br>
+                        </h1>
+
+                        Antenciosamente Anderson Andreivd
+
+
+
+                    </h2>
+                </footer>
+</body>

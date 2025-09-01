@@ -1,0 +1,205 @@
+<!DOCTYPE html5>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+
+</head>
+<style>
+    /* informações sobre borda do corpo da pagina*/
+    body {
+        margin: 0;
+    }
+
+    /* informando que trabalharemos com grid*/
+    .recipiente {
+        display: grid;
+    }
+
+    /* Definindo configuração Parte superior da Pagina*/
+    header {
+        grid-column-start: 1;
+        grid-column-end: 14;
+        background-color: rgb(78, 70, 70);
+    }
+
+    /* Definindo configuração do menu*/
+    .menu {
+        grid-column-start: 7;
+        grid-column-end: 14;
+        justify-content: center;
+        gap: 100px;
+        background-color: rgb(177, 174, 174);
+    }
+
+    /* Definindo configuração da imagem lado esquerdo*/
+    .imagem-ander {
+        grid-column-start: 1;
+        grid-column-end: 2;
+        background-color: rgb(199, 169, 169);
+
+    }
+
+    /* Definindo configurações texto principal*/
+    .texto-principal {
+        grid-column-start: 2;
+        grid-column-end: 12;
+        background-color: whitesmoke;
+        padding-left: 30px;
+        padding-right: 30px;
+        text-align: justify;
+    }
+
+    /* Definindo configuração rodapé*/
+    footer {
+        grid-column-start: 1;
+        grid-column-end: 12;
+        background-color: rgb(63, 44, 44);
+        color: rgb(0, 0, 0);
+        text-align: center;
+
+    }
+
+    /* Definindo configurações das listas e links*/
+    ul {
+        list-style-type: none;
+        color: darkslategrey;
+
+
+    }
+
+    a,
+    a:link {
+        text-decoration: none;
+        color: black;
+        padding: 8px 16px;
+        border: solid color darkslategrey 2px;
+    }
+
+
+    li {
+        float: left;
+    }
+
+    a:hover {
+        background-color: rgb(80, 24, 24);
+        color: beige;
+
+    }
+</style>
+
+<body>
+
+
+    <!- parte superior da pagina -->
+
+        <header class="recipiente">
+            <h1 style="color: rgb(0, 0, 0);text-align: center;">Fale conosco
+            </h1>
+            <br>
+
+        </header>
+        <!-desenvolvendo corpo do trabalho informações sobre a pagina -->
+            <nav class="recipiente menu">
+
+                <ul>
+                    <li><a href="Trabalho.html">Pagina principal</a></li>
+                    <li><a href="Minha-formacao-profissional.html">Minha formação profissional</a></li>
+                    <li><a href="Meus-hobies.html">Meus-hobies Favoritos</a></li>
+                    <li><a href="Meus-Trabalhos.html">Meus Trabalhos</a></li>
+                </ul>
+
+            </nav>
+
+            <div class="recipiente">
+                <aside class="imagem-ander">
+                    <img src="imagens/img-ander-contato.jpg" max height="400px" width="250px">
+                    <div class="informacoes">
+                        <h3>
+                            <p><b> Contatos: </b>
+                            <h3>
+                                </p>
+                                <h4>
+                                    <p><b>E-mail</b>
+
+                                    </p>
+
+                                    <p><b> andersonandreivid@gmail.com</b>
+                                        <br>
+                                        <p>Telefone:</p>
+                                        <p>Solicite por e-mail</p>
+
+
+                                
+
+
+
+                                </h4>
+                    </div>
+
+
+                </aside>
+
+                <selection class="texto-principal">
+
+                    <h1 style="color: darkslategrey;text-align: center;">Preencha o formulario abaixo</h1>
+
+
+                    <!-Formulário de contato -->
+                    
+                    <h1 style="text-align: justify;">Formulário</h1>
+                    <from method="post" action="teste.jsp">
+                      
+                     Nome:<br>
+                      <Input type="text" name="nome"> <br>
+                     E-mail: <br>
+                      <input type="email" name="email"> <br>
+                     Telefone: <br>
+
+                     <input type="number" name="Telefone"> <br>
+                    <br>
+
+                     Já nos conhece:<select name="ja nos conhece">
+                        <option>sim</option>
+                        <option>não</option>
+                        <option>sim-pessoalmente</option>
+                        <option>só de falar</option>
+                        <br>
+
+                         </select>
+                         <br>
+                         <br>
+            
+                        Data do contato: <input type="date" name="Data do contato">
+                        <br>
+                        <br>
+
+                        Mensagem:<br>
+                         <textarea name="mensagem" rows="10" cols="50"></textarea><br>
+                         <input type="submit">
+                         <input type="reset">
+                        
+                
+                
+                
+                    </from>
+                </selection>
+            
+
+                
+                <footer>
+                    <h2>
+
+                        <h1 style="color:rgb(0, 0, 0);text-align: center;"> Obrigado entrar em contato sua opnião é valiosa
+                            <br>
+                        </h1>
+
+                        Antenciosamente Anderson Andreivd
+
+
+
+                    </h2>
+                </footer>
+</body>
